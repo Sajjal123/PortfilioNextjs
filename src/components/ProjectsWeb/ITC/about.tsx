@@ -17,7 +17,6 @@ const AboutItc = () => {
         background: "#fff",
       }}
     >
-      {/* ================= HEADING ================= */}
       <Box
         sx={{
           maxWidth: 1300,
@@ -30,7 +29,7 @@ const AboutItc = () => {
         <Box
           sx={{
             position: "relative",
-            display: "inline-block", // 🔑 keeps pill width tight
+            display: "inline-block", // keeps pill width tight
           }}
         >
           {/* Background pill */}
@@ -62,7 +61,7 @@ const AboutItc = () => {
         </Box>
       </Box>
 
-      {/* ================= DESCRIPTION ================= */}
+   
       <Box
         sx={{
           display: "flex",
