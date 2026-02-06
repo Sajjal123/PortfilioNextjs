@@ -1,9 +1,9 @@
 "use client";
-import Image from "next/image";
+
 import React from "react";
 import { Box, Typography } from "@mui/material";
 import kdline from "@/app/assets/images/Line.svg";
-import tryghelafaboutus from "@/app/assets/images/tryghelafaboutus.webp";
+import { tryghelafaboutus } from "@/app/assets/images/index";
 
 
 const TryghelafAboutUs = () => {

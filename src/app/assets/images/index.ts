@@ -392,8 +392,17 @@ import itclogo from "./itclogo.webp";
 import itcbanimage1 from "./itcbanimage1.webp";
 import itcbanimage2 from "./itcbanimage2.webp";
 import resultmidimage1 from "./resultmidimage1.webp";
-
+import kdbancornerimage from "./kdbancornerimage.webp";
+import itcleftcornerimg from "./itcleftcornerimg.webp";
+import itcrightcornerimg from "./itcrightcornerimg.webp";
+import snake from "./snake.webp";
+import kdleftcornerimage from "./kdleftcornerimage.webp";
 export {
+  kdleftcornerimage,
+  snake,
+  itcleftcornerimg,
+  itcrightcornerimg,
+  kdbancornerimage,
   resultmidimage1,
   itcbanimage2,
   itcbanimage1,

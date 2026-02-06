@@ -1,7 +1,5 @@
 "use client";
-// import { tryghelafsolution, tryghelafsolutionlogo } from "@/app/assets/images";
-import tryghelafsolution from "@/app/assets/images/tryghelafsolution.webp";
-import tryghelafsolutionlogo from "@/app/assets/images/tryghelamsolutionlogo.svg";
+import { tryghelafsolution, tryghelafsolutionlogo } from "@/app/assets/images/index";
 import React from "react";
 import {Box, Typography } from "@mui/material";
 import Image from "next/image";

@@ -3,7 +3,7 @@
 import React from "react";
 import { Box, Typography } from "@mui/material";
 import Image from "next/image";
-import { resultmidimage1 } from "@/app/assets/images";
+import { resultmidimage1 } from "@/app/assets/images/index";
 
 const TheResult = () => {
   return (
@@ -35,10 +35,10 @@ const TheResult = () => {
             sx={{
               position: "absolute",
               left: "50%",
-              bottom: "-10px",
+              bottom: 0,
               transform: "translateX(-50%)",
-              width: { xs: 160, sm: 350, md: 350 },
-              height: 33,
+              width: { xs: 160, sm: 320, md: 320 },
+              height: 30,
               background: "#0CABED4D",
               borderRadius: "999px",
               zIndex: 0,

@@ -2,9 +2,8 @@
 
 import React from "react";
 import { Box, Button, Typography } from "@mui/material";
-// import { ConatctUs, design, desktopicon, homerepair, kdmodeling, kitchen, verticalline } from "@/app/assets/images";
-import verticalline from "@/app/assets/images/verticalline.png";
-import desktopicon from "@/app/assets/images/desktopicon.svg";
+import { ConatctUs, design, desktopicon, homerepair, kdmodeling, kitchen, verticalline } from "@/app/assets/images/index";
+
 
 
 const TryghelafResponsive = () => {

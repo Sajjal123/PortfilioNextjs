@@ -9,7 +9,7 @@ import {
   itcfeaturelogo2,
   itcfeaturelogo3,
   itcfeaturelogo4,
-} from "@/app/assets/images";
+} from "@/app/assets/images/index";
 
 const features = [
   {
@@ -62,6 +62,7 @@ const FeatureSection = () => {
         {/* LEFT TEXT */}
         <Box sx={{ maxWidth: { xs: "100%", md: "45%" } }}>
           <Typography
+          variant="h2"
             sx={{
               
               fontSize: { xs: "1.5rem", sm: "2.5rem" },
@@ -75,6 +76,7 @@ const FeatureSection = () => {
           </Typography>
 
           <Typography
+          variant="body1"
             sx={{
               
               fontSize: { xs: "1rem", md: "1.5rem" },
@@ -109,7 +111,7 @@ const FeatureSection = () => {
                 <Image src={f.icon} alt={f.title} width={60} height={60} />
               </Box>
 
-              <Typography fontWeight={600} mb={1}>
+              <Typography variant="h3" fontSize={{ xs: "0.9rem", md: "1rem" }} fontWeight={600} mb={1}>
                 {f.title}
               </Typography>
 

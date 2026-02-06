@@ -2,15 +2,7 @@
 import Image from "next/image";
 import React from "react";
 import { Box, Typography, Button } from "@mui/material";
-import tryghelafbanner from "@/app/assets/images/tryghelafbanner.webp";
-import tryghelafbannerlaptop from "@/app/assets/images/tryghelafbannerlaptop.webp";
-import tryghelafbannerlogin from "@/app/assets/images/tryghelafbannerlogin.webp";
-import tryghelaflogo from "@/app/assets/images/try-ghelaflogo.svg";
-import weblogo from "@/app/assets/images/weblogo.svg";
-import vitelogo from "@/app/assets/images/vitelogo.svg";
-import dotnetlogo from "@/app/assets/images/dotnetlogo.svg";
-import figmalogo from "@/app/assets/images/figmalogo.svg";
-import pslogo from "@/app/assets/images/Pslogo.svg";
+import { tryghelafbanner, tryghelaflogo, tryghelafbannerlaptop, tryghelafbannerlogin, vitelogo, dotnetlogo, figmalogo, pslogo, weblogo } from "@/app/assets/images/index";
 
 const logos = [vitelogo, dotnetlogo, figmalogo, pslogo];
 const TryghelafBannerSection = () => {
@@ -67,7 +59,7 @@ const TryghelafBannerSection = () => {
             // sx={{letterSpacing: "-1.5px",  fontSize: { xs: "1.5rem", md: "2.5rem", textAlign: "left", lineHeight: 1.2 } }}
             sx={{
               // lineHeight: 1.2,
-            fontSize: { xs: '1.5rem', sm: '2rem', md: '2.5rem' },
+           fontSize: { xs: "2rem", sm: "2.2rem", md: "2.5rem" },
             textAlign: { xs: "left", sm:"left", md: "left" },
             color: "#005782",
           }}
@@ -94,7 +86,7 @@ const TryghelafBannerSection = () => {
               weblogo && (
                 <Box
                   component="img"
-                  src={weblogo.src}
+                  src={weblogo}
                   alt="Web Logo"
                   sx={{
                     maxWidth: "100%",

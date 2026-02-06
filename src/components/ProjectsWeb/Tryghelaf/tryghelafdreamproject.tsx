@@ -4,7 +4,7 @@ import React from "react";
 import { Box, Button, Typography } from "@mui/material";
 import kdline from "@/app/assets/images/kdline.png";
 import Link from "next/link";
-import { design, homerepair, kdmodeling, kitchen } from "@/app/assets/images";
+import { design, homerepair, kdmodeling, kitchen } from "@/app/assets/images/index";
 
 // Feature data
 const features = [

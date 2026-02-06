@@ -2,11 +2,8 @@
 import Image from "next/image";
 import React from "react";
 import { Box, Button, Typography } from "@mui/material";
-// import { current, design, homerepair, kdmodeling, kitchen, weoffercardimage1, weoffercardimage2 } from "@/app/assets/images";
-import current from "@/app/assets/images/current.svg";
-import weoffercardimage1 from "@/app/assets/images/weoffercard1.png";
-import weoffercardimage2 from "@/app/assets/images/weoffercard2.png";
-  
+import { current, design, homerepair, kdmodeling, kitchen, weoffercardimage1, weoffercardimage2 } from "@/app/assets/images/index";
+
 
 // Feature data
 const features = [

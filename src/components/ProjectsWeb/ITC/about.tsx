@@ -49,6 +49,7 @@ const AboutItc = () => {
 
           {/* Heading text */}
           <Typography
+          variant="h2"
             sx={{
               position: "relative",
               zIndex: 1,
@@ -71,6 +72,7 @@ const AboutItc = () => {
         }}
       >
         <Typography
+        variant="body1"
           sx={{
             textAlign: "center",
             fontSize: { xs: "0.85rem", sm: "1rem", md: "1.5rem" },

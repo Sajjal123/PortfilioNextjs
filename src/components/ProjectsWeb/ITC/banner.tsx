@@ -1,26 +1,25 @@
 "use client";
-
 import React from "react";
 import { Box, Typography } from "@mui/material";
 import Image from "next/image";
 import Link from "next/link";
 
-// import {
-//   itcbannerbg,
-//   itclogo,
-//   itcbanimage1,
-//   itcbanimage2,
-//   vitelogo,
-//   dotnetlogo,
-//   weblogo,
-// } from "@/app/assets/images";
-import itcbannerbg from '@/app/assets/images/itcbannerbg.webp';
-import itclogo from '@/app/assets/images/itclogo.webp';
-import itcbanimage1 from '@/app/assets/images/itcbanimage1.webp';
-import itcbanimage2 from '@/app/assets/images/itcbanimage2.webp';
-import vitelogo from '@/app/assets/images/vitelogo.webp';
-import dotnetlogo from '@/app/assets/images/dotnetlogo.webp';
-import weblogo from '@/app/assets/images/weblogo.webp';
+import {
+  itcbannerbg,
+  itclogo,
+  itcbanimage1,
+  itcbanimage2,
+  vitelogo,
+  dotnetlogo,
+  weblogo,
+} from "@/app/assets/images/index";
+// import itcbannerbg from '@/app/assets/images/itcbannerbg.webp';
+// import itclogo from '@/app/assets/images/itclogo.webp';
+// import itcbanimage1 from '@/app/assets/images/itcbanimage1.webp';
+// import itcbanimage2 from '@/app/assets/images/itcbanimage2.webp';
+// import vitelogo from '@/app/assets/images/vitelogo.svg';
+// import dotnetlogo from '@/app/assets/images/dotnetlogo.svg';
+// import weblogo from '@/app/assets/images/weblogo.svg';
 
 const logos = [vitelogo, dotnetlogo];
 
@@ -53,6 +52,7 @@ const ItcBannerSection = () => {
           flexWrap: "wrap",
           alignItems: "center",
           justifyContent: "space-between",
+          //  gap: 5,
         }}
       >
         <Box
@@ -62,7 +62,7 @@ const ItcBannerSection = () => {
           }}
         >
           {/* Logo */}
-          {itclogo && (
+         
             <Box sx={{ width: 120, mb: 1 }}>
               <Image
                 src={itclogo}
@@ -70,10 +70,11 @@ const ItcBannerSection = () => {
                 style={{ width: "70%", height: "auto" }}
               />
             </Box>
-          )}
+          
 
           {/* Heading */}
           <Typography
+          variant="h1"
             fontWeight={800}
             sx={{
               fontSize: { xs: "1.5rem", sm: "2rem", md: "2rem" },
@@ -87,6 +88,7 @@ const ItcBannerSection = () => {
 
           {/* Description */}
           <Typography
+          variant="body1"
             sx={{
               fontSize: { xs: "0.7rem", sm: "0.9rem", md: "1rem" },
               color: "#000",
@@ -128,37 +130,24 @@ const ItcBannerSection = () => {
             maxWidth: { sm: "45%", md: "45%" },
             display: { xs: "none", sm: "flex" },
             alignItems: "flex-end",
-            gap: 1,
+            // gap: 1,
             mt: 5,
           }}
         >
-          {/* Image 1 */}
-          <Box sx={{ width: "25%" }}>
-            <Image
-              src={itcbanimage2}
-              alt="Banner Small"
-              style={{ width: "100%", height: "auto" }}
-            />
+          <Box sx={{ width: "21%" }}>
+            <Image src={itcbanimage2} alt="Banner Small" />
           </Box>
 
-          {/* Image 2 */}
           <Box sx={{ width: "25%" }}>
-            <Image
-              src={itcbanimage2}
-              alt="Banner Small"
-              style={{ width: "100%", height: "auto" }}
-            />
+            <Image src={itcbanimage2} alt="Banner Small" />
           </Box>
 
-          {/* Main Image */}
-          <Box sx={{ width: "50%" }}>
-            <Image
-              src={itcbanimage1}
-              alt="Banner Main"
-              style={{ width: "100%", height: "auto", marginBottom: 40 }}
-            />
+          <Box sx={{ width: "50%", mb: 5 }}>
+            <Image src={itcbanimage1} alt="Banner Main" />
           </Box>
         </Box>
+
+        
       </Box>
     </Box>
   );

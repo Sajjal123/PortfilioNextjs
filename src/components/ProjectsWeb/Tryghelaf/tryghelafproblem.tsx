@@ -2,9 +2,8 @@
 import Image from "next/image";
 import React from "react";
 import {Box, Typography } from "@mui/material";
-// import { tryghelafproblem, tryghelafproblemlogo } from "@/app/assets/images";
-import tryghelafproblem from "@/app/assets/images/tryghelafproblem.webp";
-import tryghelafproblemlogo from "@/app/assets/images/tryghelamproblemlogo.svg";
+import { tryghelafproblem, tryghelafproblemlogo } from "@/app/assets/images/index";
+
 
 const Tryghelafproblem = () => {
     const title = "Problem Statement";

@@ -19,6 +19,10 @@ import Tryghelafprocessflow from "@/components/ProjectsWeb/Tryghelaf/tryghelafpr
 import TryghelafResult from "@/components/ProjectsWeb/Tryghelaf/tryghelafresult";
 import TryghelafResponsive from "@/components/ProjectsWeb/Tryghelaf/tryghelafresponsive";
 import TryghelafDreamProject from "@/components/ProjectsWeb/Tryghelaf/tryghelafdreamproject";
+import KdBanner from "@/components/ProjectsWeb/KitchenDesign/kdbanner";
+import kdProblemSolution from "@/components/ProjectsWeb/KitchenDesign/kdproblem";
+import kdFeatureSection from "@/components/ProjectsWeb/KitchenDesign/kdfeatures";
+import kdProcessFlow from "@/components/ProjectsWeb/KitchenDesign/kdprocessflow";
 
 // Component mapping
 const componentMap: Record<string, React.ComponentType<any>> = {
@@ -39,7 +43,11 @@ const componentMap: Record<string, React.ComponentType<any>> = {
   tryghelafresult: TryghelafResult,
   tryghelafresponsive: TryghelafResponsive,
   tryghelafdreamproject: TryghelafDreamProject,
-  
+
+  kdbanner: KdBanner,
+  kdproblem: kdProblemSolution,
+  kdfeatures: kdFeatureSection,
+  kdprocessflow: kdProcessFlow,
 };
 
 export default function ProjectPage() {

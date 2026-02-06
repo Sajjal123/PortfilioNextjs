@@ -17,19 +17,28 @@ export default function HomePage() {
             <h2 className="text-3xl md:text-4xl font-bold mb-4">Project Gallery</h2>
             <p className="text-gray-600 dark:text-gray-400">At FIDSOR, our Project Gallery is a reflection of the passion, creativity, and collaboration that drive our teams. We believe that great results come from empowered individuals, which is why our culture nurtures innovation, well-being, and growth. Each project you see here is not just a milestone—it’s a testament to our commitment to meaningful, impactful work</p>
           </div>
-          <Link
+          {/* <Link
+            href="/portfolio"
+            className="hidden md:block text-blue-600 font-bold hover:translate-x-1 transition-transform"
+          >
+            View All Projects →
+          </Link> */}
+        </div>
+
+        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+          {featuredWork.map(item => (
+            <PortfolioCard key={item.id} {...item} />
+          ))}
+          
+        </div>
+         <div className="flex justify-center items-end mt-5">
+            <Link
             href="/portfolio"
             className="hidden md:block text-blue-600 font-bold hover:translate-x-1 transition-transform"
           >
             View All Projects →
           </Link>
-        </div>
-
-        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-          {featuredWork.map(item => (
-            <PortfolioCard key={item.id} {...item} />
-          ))}
-        </div>
+           </div>
 
         <div className="mt-12 md:hidden text-center">
           <Link

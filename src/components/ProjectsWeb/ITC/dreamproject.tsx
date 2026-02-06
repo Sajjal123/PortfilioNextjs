@@ -3,7 +3,7 @@
 import React from "react";
 import { Box, Button, Typography } from "@mui/material";
 import Image from "next/image";
-import { design, homerepair, kdmodeling, kitchen } from "@/app/assets/images";
+import { design, homerepair, kdmodeling, kitchen } from "@/app/assets/images/index";
 import Link from "next/link";
 
 // Feature data
@@ -41,21 +41,21 @@ const DreamProject = () => {
         width: "100%",
         // minHeight: { xs: "auto", md: "20vh" },
         px: { xs: 2, md: 4 },
-        py: { xs: 5, md: 5 },
+        py: { xs: 2,md: 3 },
         background: "#fff",
         m: 0,
       }}
     >
       {/* Heading */}
-      <Box sx={{ maxWidth: 1300, mx: "auto", textAlign: "center", mb: 6 }}>
+      <Box sx={{ maxWidth: 1300, mx: "auto", textAlign: "center", mb: 5 }}>
         <Box
           sx={{
+           
             p: 5,
             minHeight: "291px",
             width: "100%",
             mx: "auto",
             background: "#0CAAEC",
-            mb: 6,
             borderRadius: 1,
           }}
         >
@@ -75,9 +75,9 @@ const DreamProject = () => {
             sx={{
               fontSize: { xs: "0.8rem", sm: "1rem", md: "1rem" },
               color: "#fff",
-              maxWidth: 800,
+              maxWidth: 820,
               mx: "auto",
-              textAlign: "justify",
+              textAlign: "center",
             }}
           >
             {description}
@@ -93,14 +93,14 @@ const DreamProject = () => {
               height: 47.91,
               fontWeight: "bold",
               px: 3,
-              py: 1,
+              // py: 1,
               mt: 2,
               background: "#fff",
               color: "#000",
               fontSize: { xs: "0.75rem", sm: "0.85rem" },
               "&:hover": {
                 background: "#fff",
-                transform: "scale(1.05)",
+                transform: "scale(1.02)",
               },
             }}
           >

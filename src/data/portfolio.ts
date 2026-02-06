@@ -55,6 +55,25 @@ export const portfolioItems: PortfolioItem[] = [
       { id: "dreamproject", component: "tryghelafdreamproject" },
     ],
   },
+  {
+    id: 3,
+    title: "Kitchen Design",
+    slug: "kitchen-design",
+    category: "Web",
+    categorySlug: "web",
+    image:  "/portfolio/tryghelafbannerlogin.webp",  // ✅ ADD THIS
+    sections: [
+      { id: "banner", component: "kdbanner" },
+      // { id: "about", component: "tryghelafabout" },
+      { id: "problem", component: "kdproblem" },
+      // { id: "solution", component: "tryghelafsolution" },
+      { id: "features", component: "kdfeatures" },
+      { id: "processflow", component: "kdprocessflow" },
+      // { id: "result", component: "tryghelafresult" },
+      // { id: "responsive", component: "tryghelafresponsive" },
+      // { id: "dreamproject", component: "tryghelafdreamproject" },
+    ],
+  },
  
 ];
 

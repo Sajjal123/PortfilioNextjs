@@ -2,10 +2,7 @@
 import Image from "next/image";
 import React from "react";
 import { Box, Typography } from "@mui/material";
-// import { design, firelogo, homerepair, kdline, kdmodeling, kdresult1, kdresult2, kitchen } from "@/app/assets/images";
-import firelogo from "@/app/assets/images/firelogo.svg";
-import kdresult1 from "@/app/assets/images/kdresult1.webp";
-import kdresult2 from "@/app/assets/images/kdresult2.webp";
+import { firelogo, kdresult1, kdresult2, kitchen } from "@/app/assets/images/index";
 
 const TryghelafResult = () => {
 
@@ -46,65 +43,6 @@ const TryghelafResult = () => {
         The Result
       </Typography>
 
-
-         {/* <Box
-            sx={{
-                display:"flex",
-                maxWidth: 1300,
-                mx:"auto",
-                justifyContent:"center",
-                
-            }}    
-        
-            >
-        
-        
-               {kdresult1 && kdresult2 && (
-                                       
-                                  <Box
-                                             sx={{
-                                              //  maxWidth: {  sm: "45%", md: "45%" },
-                                               width: "100%",
-                                               position: "relative",
-                                               mx: "auto",
-                                               mb: { xs: 4, md: 0 },               // mobile me bottom margin
-                                               display: { xs:"column", sm:"block", md:"block"},
-                                             }}
-                                           >
-                                         <Image
-                                           src={kdresult1}
-                                           alt="Tryghelaf result Image"
-                                           style={{
-                                            //  width: "1097.42px",
-                                            //  height: "700.05px",
-                                            width: "100%",
-                                            maxWidth: 1097,
-                                            height: "auto",
-                                             objectFit: "contain",
-                                             zIndex:2,
-                                           }}
-                                  />
-                                        <Box sx={{display: { xs:"none", sm:"block", md:"block"}, }}>
-                                           <Image
-                                              src={kdresult2}
-                                              alt="Overlay"
-                                              style={{
-                                              position: "absolute",
-                                              bottom: -100,    // -100px from bottom
-                                              left: -50,   // 10px from left
-                                            //   width: "372.87px",
-                                            //  height: "457.32px",
-                                              width: "100%",
-                                              maxWidth: 373,
-                                              height: "80%",
-                                              objectFit: "contain",
-                                              }}
-                                          />
-                                        </Box>
-                                </Box>
-                              )}
-        
-      </Box> */}
       <Box
           sx={{
             display: "flex",

@@ -3,7 +3,7 @@
 import React from "react";
 import { Box, Typography } from "@mui/material";
 import Image from "next/image";
-import { desktopicon, verticalline } from "@/app/assets/images";
+import { desktopicon, snake, verticalline } from "@/app/assets/images/index";
 
 const Responsive = () => {
   const description =
@@ -18,8 +18,28 @@ const Responsive = () => {
         px: { xs: 2, md: 4 },
         py: { xs: 5, md: 4 },
         background: "#fff",
+         position: "relative",
+        overflow: "hidden",
       }}
     >
+       <Box
+                sx={{
+                  // mt: 7,
+                      position: "absolute",
+                      // top: { xs: -2, md: -5 },
+                      // left: { xs: 2, md: 2 },
+                      width: "100%",
+                    //   maxWidth: 300,
+                      zIndex: 1,
+                      pointerEvents: "none",
+                    }}
+                  >
+                  <Image
+                      src={snake}
+                      alt="Union Decorative Shape"
+                      style={{ width: "100%", height: "auto", objectFit: "cover" }}
+                  />
+               </Box>
       {/* Heading Section */}
       <Box sx={{ maxWidth: 1300, mx: "auto", mb: 6 }}>
         <Box
@@ -34,8 +54,11 @@ const Responsive = () => {
             borderRadius: 1,
             py: 0,
             px: 5,
+            position: "relative",
+             overflow: "hidden",
           }}
         >
+
           {/* Desktop Icon */}
           <Box sx={{ position: "relative", width: 66, height: 66 }}>
             <Image

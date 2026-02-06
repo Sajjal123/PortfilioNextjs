@@ -2,13 +2,8 @@
 import Image from "next/image";
 import React from "react";
 import { Box, Typography } from "@mui/material";
-// import { handslogo, process1, process2, process3, process4, process5 } from "@/app/assets/images";
-import handslogo from '@/app/assets/images/handslogo.png';
-import process1 from '@/app/assets/images/1.svg';
-import process2 from '@/app/assets/images/2.svg';
-import process3 from '@/app/assets/images/3.svg';
-import process4 from '@/app/assets/images/4.svg';
-import process5 from '@/app/assets/images/5.svg';
+import { handslogo, process1, process2, process3, process4, process5 } from "@/app/assets/images/index";
+
 
 // Feature data with bgColor and numberColor
 const features = [
